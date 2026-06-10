@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 84.31 98.01">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #fbf9f6;
+      }
+
+      .cls-3 {
+        clip-path: url(#clippath-1-icon);
+      }
+
+      .cls-4 {
+        fill: #ef382f;
+      }
+
+      .cls-5 {
+        fill: #7d2267;
+      }
+
+      .cls-6 {
+        fill: #ee2b5d;
+      }
+
+      .cls-7 {
+        fill: #fbac1f;
+      }
+
+      .cls-8 {
+        fill: #01a0a2;
+      }
+
+      .cls-9 {
+        clip-path: url(#clippath-icon);
+      }
+    </style>
+    <clipPath id="clippath-icon">
+      <rect class="cls-1" width="84.31" height="98.01"/>
+    </clipPath>
+    <clipPath id="clippath-1-icon">
+      <rect class="cls-1" y="0" width="84.31" height="98.01"/>
+    </clipPath>
+  </defs>
+  <g class="cls-9">
+    <g class="cls-3">
+      <path class="cls-8" d="M43.7,12.96s-16.16.5-28.86,4.29v32.16s0,.03,0,.08h28.87V12.96Z"/>
+      <path class="cls-7" d="M14.84,49.49c-.1,1.51-1.11,24.41,28.87,36.53v-36.53H14.84Z"/>
+      <path class="cls-4" d="M43.7,49.49v36.53c29.97-12.12,28.97-35.02,28.87-36.53h-28.87Z"/>
+      <path class="cls-6" d="M72.56,17.25c-12.7-3.79-28.86-4.29-28.86-4.29v33.64c9.86-9.43,25.72-21.74,28.86-24.15v-5.21Z"/>
+      <path class="cls-5" d="M53.26,49.49h19.31c0-.05,0-.08,0-.08v-23.09c-4.61,4.97-12.82,14.54-19.3,23.17"/>
+      <path class="cls-2" d="M73.11,22.03s-.19.15-.55.42c-3.14,2.42-19,14.72-28.86,24.15-1.05,1-2.03,1.97-2.91,2.88,0,0,0,.14-1.98-.85-1.98-.99-9.92-7.39-9.92-7.39,0,0-2.58-.28-5.03,3.44,0,0,14.4,20.01,16.6,20.78,0,0,.22,1.87,9.35-11.21,1.06-1.53,2.23-3.12,3.45-4.76,6.48-8.63,14.7-18.2,19.3-23.17,1.99-2.15,3.31-3.44,3.52-3.41l-2.97-.88Z"/>
+    </g>
+  </g>
+</svg>
